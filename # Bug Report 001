@@ -1,0 +1,29 @@
+# Bug Report 001
+
+**Title:** Email field accepts invalid format without showing error
+
+**Environment:** Chrome / demoqa.com/text-box
+
+**Severity:** Medium  
+**Priority:** High  
+**Status:** New
+
+---
+
+## Steps to Reproduce
+
+1. Open https://demoqa.com/text-box
+2. Enter any text in the Full Name field: "Test User"
+3. Enter invalid email without @ symbol: "testgmail.com"
+4. Click the Submit button
+
+## Expected Result
+An error message appears: "Please enter a valid email address"
+
+## Actual Result
+Form submits successfully and displays the invalid email as if it were valid. No validation error is shown.
+
+---
+
+**Reported by:** Illia Syrov  
+**Date:** 2026-06-24
